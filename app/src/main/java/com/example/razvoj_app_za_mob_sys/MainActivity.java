@@ -20,8 +20,6 @@ import com.google.android.material.tabs.TabLayoutMediator;
 
 /**
  * Glavna aktivnost aplikacije "Lični Organizator"
- * Sadrži TabLayout sa ViewPager2 za navigaciju između fragmenata
- * Implementira sve lifecycle metode
  * 
  * @author Josip Mihajlović MIT 18/24
  */
@@ -46,7 +44,6 @@ public class MainActivity extends AppCompatActivity {
     
     /**
      * onCreate - poziva se kada se aktivnost prvi put kreira
-     * Ovde inicijalizujemo UI i podatke
      */
     @Override
     protected void onCreate(Bundle savedInstanceState) {

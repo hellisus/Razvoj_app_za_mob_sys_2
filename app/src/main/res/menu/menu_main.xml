@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Glavni Options Menu sa podmenijima
+     @author Josip Mihajlović MIT 18/24 -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Stavka za sortiranje sa podmenijem -->
+    <item
+        android:id="@+id/menu_sort"
+        android:title="@string/menu_sort"
+        android:icon="@drawable/ic_sort"
+        app:showAsAction="ifRoom">
+        <!-- Podmeni za opcije sortiranja -->
+        <menu>
+            <item
+                android:id="@+id/menu_sort_date"
+                android:title="@string/menu_sort_date" />
+            <item
+                android:id="@+id/menu_sort_priority"
+                android:title="@string/menu_sort_priority" />
+            <item
+                android:id="@+id/menu_sort_name"
+                android:title="@string/menu_sort_name" />
+        </menu>
+    </item>
+
+    <!-- Stavka za podešavanja -->
+    <item
+        android:id="@+id/menu_settings"
+        android:title="@string/menu_settings"
+        android:icon="@drawable/ic_settings"
+        app:showAsAction="never" />
+
+    <!-- Stavka za deljenje -->
+    <item
+        android:id="@+id/menu_share"
+        android:title="@string/menu_share"
+        android:icon="@drawable/ic_share"
+        app:showAsAction="never" />
+
+    <!-- Stavka za pomoć -->
+    <item
+        android:id="@+id/menu_help"
+        android:title="@string/menu_help"
+        android:icon="@drawable/ic_help"
+        app:showAsAction="never" />
+
+    <!-- Stavka za informacije o aplikaciji -->
+    <item
+        android:id="@+id/menu_about"
+        android:title="@string/menu_about"
+        android:icon="@drawable/ic_about"
+        app:showAsAction="never" />
+
+</menu>

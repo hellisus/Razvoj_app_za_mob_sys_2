@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    
+    <!-- Tamna tema aplikacije -->
+    <style name="Base.Theme.Razvoj_app_za_mob_sys" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primarne boje - tamna verzija -->
+        <item name="colorPrimary">@color/primary_light</item>
+        <item name="colorPrimaryDark">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        
+        <!-- Sekundarne boje -->
+        <item name="colorSecondary">@color/secondary_light</item>
+        <item name="colorSecondaryVariant">@color/secondary</item>
+        
+        <!-- Pozadina i površine za tamnu temu -->
+        <item name="android:colorBackground">#121212</item>
+        <item name="colorSurface">#1E1E1E</item>
+        
+        <!-- Boje teksta za tamnu temu -->
+        <item name="colorOnPrimary">#000000</item>
+        <item name="colorOnSecondary">#000000</item>
+        <item name="colorOnBackground">#FFFFFF</item>
+        <item name="colorOnSurface">#FFFFFF</item>
+        
+        <!-- Status bar boja -->
+        <item name="android:statusBarColor">@color/primary_dark</item>
+    </style>
+    
+</resources>

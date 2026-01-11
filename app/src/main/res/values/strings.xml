@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Naziv aplikacije i osnovni podaci -->
+    <string name="app_name">Josip Mihajlović MIT 18/24</string>
+    <string name="title_bar_text">Josip Mihajlović MIT 18/24</string>
+    <string name="app_subtitle">Lični Organizator</string>
+    
+    <!-- Nazivi tabova -->
+    <string name="tab_home">Početna</string>
+    <string name="tab_tasks">Zadaci</string>
+    <string name="tab_add">Dodaj</string>
+    <string name="tab_settings">Podešavanja</string>
+    <string name="tab_extras">Dodatno</string>
+    
+    <!-- Početni ekran -->
+    <string name="welcome_title">Dobrodošli!</string>
+    <string name="welcome_message">Aplikacija za organizaciju vaših dnevnih zadataka</string>
+    <string name="student_info">Student: Josip Mihajlović\nBroj indeksa: MIT 18/24</string>
+    <string name="app_description">Ova aplikacija vam omogućava da pratite svoje zadatke, postavljate prioritete i organizujete svoj dan.</string>
+    
+    <!-- Forma za dodavanje zadataka -->
+    <string name="task_title_hint">Unesite naziv zadatka</string>
+    <string name="task_description_hint">Unesite opis zadatka</string>
+    <string name="task_phone_hint">Broj telefona (za SMS)</string>
+    <string name="btn_add_task">Dodaj zadatak</string>
+    <string name="btn_clear">Obriši</string>
+    <string name="btn_update">Ažuriraj</string>
+    <string name="btn_cancel">Otkaži</string>
+    
+    <!-- Prioriteti (RadioButton grupa) -->
+    <string name="priority_label">Prioritet:</string>
+    <string name="priority_low">Nizak</string>
+    <string name="priority_medium">Srednji</string>
+    <string name="priority_high">Visok</string>
+    
+    <!-- Kategorije (CheckBox grupa) -->
+    <string name="category_label">Kategorije:</string>
+    <string name="category_work">Posao</string>
+    <string name="category_personal">Lično</string>
+    <string name="category_shopping">Kupovina</string>
+    <string name="category_health">Zdravlje</string>
+    
+    <!-- Spinner opcije -->
+    <string name="spinner_label">Status zadatka:</string>
+    <string name="status_new">Novi</string>
+    <string name="status_in_progress">U toku</string>
+    <string name="status_completed">Završen</string>
+    <string name="status_cancelled">Otkazan</string>
+    
+    <!-- Lista zadataka -->
+    <string name="tasks_empty">Nema zadataka. Dodajte prvi zadatak!</string>
+    <string name="task_completed">Završen</string>
+    <string name="task_pending">U toku</string>
+    
+    <!-- Podešavanja -->
+    <string name="settings_title">Podešavanja aplikacije</string>
+    <string name="settings_notifications">Omogući obaveštenja</string>
+    <string name="settings_sound">Zvučni efekti</string>
+    <string name="settings_dark_mode">Tamna tema</string>
+    <string name="settings_font_size">Veličina fonta:</string>
+    <string name="settings_language">Jezik:</string>
+    <string name="settings_default_priority">Podrazumevani prioritet:</string>
+    <string name="settings_save">Sačuvaj podešavanja</string>
+    
+    <!-- Dodatne funkcije -->
+    <string name="extras_title">Dodatne funkcije</string>
+    <string name="extras_orientation">Orijentacija ekrana:</string>
+    <string name="extras_portrait">Portret</string>
+    <string name="extras_landscape">Pejzaž</string>
+    <string name="extras_sms_title">Pošalji SMS podsetnik</string>
+    <string name="extras_sms_hint">Unesite poruku</string>
+    <string name="extras_phone_hint">Unesite broj telefona</string>
+    <string name="btn_send_sms">Pošalji SMS</string>
+    <string name="extras_webview_title">Web pregled</string>
+    <string name="btn_load_web">Učitaj stranicu</string>
+    <string name="webview_url">https://www.google.com</string>
+    
+    <!-- Meniji -->
+    <string name="menu_settings">Podešavanja</string>
+    <string name="menu_about">O aplikaciji</string>
+    <string name="menu_help">Pomoć</string>
+    <string name="menu_share">Podeli</string>
+    <string name="menu_export">Izvoz podataka</string>
+    <string name="menu_import">Uvoz podataka</string>
+    <string name="menu_sort">Sortiraj</string>
+    <string name="menu_sort_date">Po datumu</string>
+    <string name="menu_sort_priority">Po prioritetu</string>
+    <string name="menu_sort_name">Po nazivu</string>
+    <string name="menu_edit">Izmeni</string>
+    <string name="menu_delete">Obriši</string>
+    <string name="menu_mark_done">Označi kao završeno</string>
+    
+    <!-- Dijalozi i obaveštenja -->
+    <string name="dialog_delete_title">Potvrda brisanja</string>
+    <string name="dialog_delete_message">Da li ste sigurni da želite da obrišete ovaj zadatak?</string>
+    <string name="dialog_yes">Da</string>
+    <string name="dialog_no">Ne</string>
+    <string name="dialog_about_title">O aplikaciji</string>
+    <string name="dialog_about_message">Lični Organizator v1.0\n\nSeminarski rad\nStudent: Josip Mihajlović\nIndeks: MIT 18/24\n\nAndroid aplikacija za organizaciju zadataka.</string>
+    
+    <!-- Toast poruke -->
+    <string name="toast_task_added">Zadatak je uspešno dodat!</string>
+    <string name="toast_task_updated">Zadatak je ažuriran!</string>
+    <string name="toast_task_deleted">Zadatak je obrisan!</string>
+    <string name="toast_settings_saved">Podešavanja su sačuvana!</string>
+    <string name="toast_sms_sent">SMS je poslat!</string>
+    <string name="toast_sms_failed">Greška pri slanju SMS-a!</string>
+    <string name="toast_fill_fields">Molimo popunite sva polja!</string>
+    <string name="toast_permission_denied">Dozvola odbijena!</string>
+    <string name="toast_long_click">Dugi pritisak detektovan!</string>
+    
+    <!-- Snackbar poruke -->
+    <string name="snackbar_undo">Poništi</string>
+    <string name="snackbar_task_deleted">Zadatak obrisan</string>
+    
+    <!-- SeekBar -->
+    <string name="seekbar_volume">Jačina zvuka: %d%%</string>
+    <string name="seekbar_font">Veličina fonta: %d</string>
+    
+    <!-- Spinner stavke - string array -->
+    <string-array name="status_array">
+        <item>Novi</item>
+        <item>U toku</item>
+        <item>Završen</item>
+        <item>Otkazan</item>
+    </string-array>
+    
+    <string-array name="priority_array">
+        <item>Nizak</item>
+        <item>Srednji</item>
+        <item>Visok</item>
+    </string-array>
+    
+    <string-array name="language_array">
+        <item>Srpski</item>
+        <item>English</item>
+    </string-array>
+    
+    <string-array name="font_size_array">
+        <item>Mali</item>
+        <item>Srednji</item>
+        <item>Veliki</item>
+    </string-array>
+    
+    <!-- Accessibility -->
+    <string name="content_desc_logo">Logo aplikacije</string>
+    <string name="content_desc_task_icon">Ikona zadatka</string>
+    <string name="content_desc_delete">Dugme za brisanje</string>
+    <string name="content_desc_edit">Dugme za izmenu</string>
+    
+    <!-- FAB -->
+    <string name="fab_add_task">Dodaj novi zadatak</string>
+</resources>

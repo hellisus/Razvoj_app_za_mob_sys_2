@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Layout za jedan item u RecyclerView listi zadataka
+     Koristi RelativeLayout za overlay elemente i CardView za stil
+     @author Josip Mihajlović MIT 18/24 -->
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/cardTask"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="4dp"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackground">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- Indikator prioriteta (vertikalna linija) -->
+        <View
+            android:id="@+id/viewPriorityIndicator"
+            android:layout_width="4dp"
+            android:layout_height="match_parent"
+            android:layout_alignParentStart="true"
+            android:layout_marginEnd="12dp"
+            android:background="@color/priority_medium" />
+
+        <!-- CheckBox za označavanje završenog zadatka -->
+        <CheckBox
+            android:id="@+id/cbTaskCompleted"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@id/viewPriorityIndicator"
+            android:layout_centerVertical="true"
+            android:buttonTint="@color/primary" />
+
+        <!-- Kontejner za tekstualne informacije -->
+        <LinearLayout
+            android:id="@+id/containerText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@id/cbTaskCompleted"
+            android:layout_toStartOf="@id/btnTaskMenu"
+            android:orientation="vertical"
+            android:layout_centerVertical="true">
+
+            <!-- Naziv zadatka -->
+            <TextView
+                android:id="@+id/tvTaskTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="16sp"
+                android:textColor="@color/text_primary"
+                android:textStyle="bold"
+                android:ellipsize="end"
+                android:maxLines="1"
+                tools:text="Naziv zadatka" />
+
+            <!-- Opis zadatka -->
+            <TextView
+                android:id="@+id/tvTaskDescription"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textSize="14sp"
+                android:textColor="@color/text_secondary"
+                android:ellipsize="end"
+                android:maxLines="2"
+                tools:text="Opis zadatka koji može biti duži" />
+
+            <!-- Horizontalni layout za tagove -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="horizontal">
+
+                <!-- Tag za prioritet -->
+                <TextView
+                    android:id="@+id/tvTaskPriority"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingHorizontal="8dp"
+                    android:paddingVertical="2dp"
+                    android:textSize="10sp"
+                    android:textColor="@color/white"
+                    android:background="@drawable/tag_background"
+                    tools:text="Visok" />
+
+                <!-- Tag za status -->
+                <TextView
+                    android:id="@+id/tvTaskStatus"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:paddingHorizontal="8dp"
+                    android:paddingVertical="2dp"
+                    android:textSize="10sp"
+                    android:textColor="@color/white"
+                    android:background="@drawable/tag_background_secondary"
+                    tools:text="U toku" />
+
+                <!-- Datum kreiranja -->
+                <TextView
+                    android:id="@+id/tvTaskDate"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:textSize="10sp"
+                    android:textColor="@color/text_hint"
+                    tools:text="01.01.2024" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Dugme za meni (3 tačke) -->
+        <ImageButton
+            android:id="@+id/btnTaskMenu"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_more_vert"
+            android:contentDescription="Meni"
+            app:tint="@color/text_secondary" />
+
+    </RelativeLayout>
+
+</com.google.android.material.card.MaterialCardView>

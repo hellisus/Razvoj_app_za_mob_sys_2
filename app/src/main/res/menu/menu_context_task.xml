@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Context Menu za dugi pritisak na zadatak
+     @author Josip Mihajlović MIT 18/24 -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Označi kao završeno -->
+    <item
+        android:id="@+id/context_mark_done"
+        android:title="@string/menu_mark_done"
+        android:icon="@drawable/ic_tasks" />
+
+    <!-- Izmeni zadatak -->
+    <item
+        android:id="@+id/context_edit"
+        android:title="@string/menu_edit"
+        android:icon="@drawable/ic_edit" />
+
+    <!-- Obriši zadatak -->
+    <item
+        android:id="@+id/context_delete"
+        android:title="@string/menu_delete"
+        android:icon="@drawable/ic_delete" />
+
+    <!-- Podeli zadatak -->
+    <item
+        android:id="@+id/context_share"
+        android:title="@string/menu_share"
+        android:icon="@drawable/ic_share" />
+
+</menu>
